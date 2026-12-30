@@ -7,7 +7,7 @@ Staf IT di perbankan syariah, Indonesia. Saya membuat aplikasi kecil yang menyel
 | | Aplikasi | Isi |
 |---|---|---|
 | 🗄️ | **[SQL Backup And Restore Management](https://github.com/ridwnnawawi/sql-backup-restore-management)** | Backup & restore SQL Server terjadwal: ZIP + AES-256, FTP/NAS, retensi, label Before/After Closing, kontrol dari HP (panel web + bot Telegram), nama kantor dan warna tema. C# .NET 4.8 + WebView2. |
-| 📑 | **[iDeb Recap](https://github.com/ridwnnawawi/ideb-recap)** | Alur iDeb SLIK OJK dari pengajuan marketing, persetujuan SPV, proses petugas, sampai rekap hasil & analisis pembiayaan, nama kantor dan warna tema. Tauri 2 + Rust, SQL Server multi-pengguna. |
+| 📑 | **[Rekap SLIK & Ideb Management](https://github.com/ridwnnawawi/rekap-slik-ideb-management)** | Alur iDeb SLIK OJK dari pengajuan marketing (dengan lampiran KTP), persetujuan SPV, proses petugas, sampai rekap hasil & analisis pembiayaan; nama kantor, warna tema, dan update otomatis. Tauri 2 + Rust, SQL Server multi-pengguna. |
 
 ## Alat yang sering saya pakai
 
