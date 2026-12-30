@@ -17,3 +17,7 @@ Staf IT di perbankan syariah, Indonesia. Saya membuat aplikasi kecil yang menyel
 
 - Aplikasi satu PC dibuat desktop (Tauri / .NET), aplikasi banyak pengguna dibuat web.
 - Setiap rilis diuji otomatis dan disertai SHA-256.
+
+## Untuk lembaga keuangan
+
+Aplikasi di sini berlisensi **PolyForm Noncommercial**: gratis untuk belajar dan uji coba. Bank, BPR, BPRS, dan lembaga keuangan lain yang ingin memakainya dapat menghubungi saya untuk **lisensi komersial, instalasi, dan dukungan**.
